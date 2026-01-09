@@ -1,0 +1,9 @@
+Given the following city-level delivery performance summary:
+
+{{city_summary}}
+
+Explain:
+1. Whether delays appear structural or individual
+2. The role of peak-hour congestion
+3. Any risk of unfair evaluation
+4. What decisions should be considered

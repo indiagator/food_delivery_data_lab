@@ -1,0 +1,8 @@
+Given the following delivery partner performance summary:
+
+{{partner_summary}}
+
+Assess:
+- Whether performance evaluation appears fair
+- Whether variance suggests perception bias
+- What adjustments should be considered

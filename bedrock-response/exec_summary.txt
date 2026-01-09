@@ -1,0 +1,48 @@
+# Executive Briefing: Delivery Operations Analysis
+
+## Current State
+
+Across all four cities, **new delivery partners consistently underperform experienced and veteran partners** by substantial margins:
+- New partners: 7.23 min avg delay, 61.75% late delivery rate
+- Experienced partners: 5.67 min avg delay, 52.22% late delivery rate
+- Veteran partners: 4.64 min avg delay, 45.47% late delivery rate
+
+This pattern is **identical across all geographies**, suggesting a systemic issue rather than city-specific problems.
+
+## Structural Risks Identified
+
+### 1. **Onboarding Inadequacy**
+The 2.6-minute performance gap between new and veteran partners indicates insufficient training, route familiarization, or system acclimation. New partners handle ~32% of capacity (38 of 120 partners per city) while producing disproportionate delays.
+
+### 2. **Geographic Pressure Points**
+- **Bangalore**: Highest absolute delays (6.93 min avg) with only 9 kitchens serving 828 orders each—suggesting facility concentration creates bottlenecks
+- **Hyderabad**: Despite having 18 kitchens (best distribution), still shows 47.86% late rate, indicating kitchen count alone doesn't resolve delivery challenges
+
+### 3. **Data Structure Concern**
+Partner experience-level metrics are **duplicated identically** across all cities (same counts, same performance). This either indicates:
+- Partners operate across multiple cities (unlikely at scale)
+- Data aggregation methodology that obscures city-specific partner performance
+- Reporting artifact requiring validation
+
+## Decision Trade-offs
+
+**Short-term vs. Long-term:**
+- Restricting new partner volume would immediately improve metrics but throttle growth capacity
+- Extended onboarding increases costs and delays partner activation
+
+**Centralization vs. Distribution:**
+- Bangalore's concentrated kitchen model (9 locations) may offer efficiency but creates delivery distance challenges
+- Hyderabad's distributed model (18 locations) hasn't eliminated delays, suggesting routing/dispatch optimization matters more than proximity alone
+
+**Experience Premium:**
+- Veteran partners show 35% better on-time performance than new partners
+- Retention and development programs may yield better ROI than constant recruitment
+
+## Recommended Focus Areas
+
+1. **Validate data integrity** on partner-city assignment structure
+2. **Quantify onboarding gaps**: What do veterans know that new partners don't?
+3. **Analyze kitchen-to-delivery-zone matching** in Bangalore specifically
+4. **Model capacity needs**: Can we absorb growth with current 70% late-delivery baseline?
+
+The system is not failing due to individual performance—it's revealing design limitations in training, capacity planning, and facility placement that become visible under current demand levels.
